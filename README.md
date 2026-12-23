@@ -2,7 +2,7 @@
 
 [Open the portfolio](https://luispazdev.github.io/portfolio/)
 
-A selection of interactive sample workflows for small businesses and agencies. These are independent demonstrations with fictional records. The site does not claim client outcomes, collect leads or accept uploads.
+A selection of interactive sample workflows for small businesses and agencies. These are independent demonstrations with fictional records. All examples use synthetic data.
 
 | Demo | Reproduce | Check |
 | --- | --- | --- |
@@ -21,3 +21,13 @@ Use Node 22+, npm ci, node --test logic.test.mjs and npm run build. The main bra
 With Python Playwright and its browsers installed, run python test.py for local builds or LIVE=1 python test.py after deployment. ENGINE=webkit selects WebKit. The local test intercepts the portfolio origin to serve the build, injects a temporary catalog outage and checks recovery against the real demo API. Browser checks require network access to that service. CSV downloads are checked with Chromium.
 
 The earlier portfolio remains in Git history.
+
+## Order recovery case study
+
+The interactive receipt is a client-side simulation with fictional data. Its first state represents a lost acknowledgement. Retry uses a stable key, leaving the amount at $98.00 even after repeated attempts. A new ID with the same amount represents a separate order. The three original examples remain accessible through their deep links.
+
+The [integration evidence](checkout-test.json) is a separate snapshot from a local WooCommerce and Tryton CRM lab. An automated browser submitted one synthetic order. The importer read WooCommerce orders with wc_get_orders and wc_get_order, mapped the order to a Tryton opportunity via JSON-RPC, then read the amount, reference, contact and state from Tryton. A second run matched the existing record. The lab used a single local writer and synthetic USD orders. It did not test hosted CRM credentials, real payments or production traffic.
+
+[EasyShoes](https://luispazdev.github.io/easyshoes-fe/) and [PizzApp](https://luispazdev.github.io/pizzapp/) demonstrate pricing and pickup flows independently of the private lab.
+
+Run node --test logic.test.mjs replay.test.mjs, npm run build and python check_intro.py. Set ENGINE=webkit for WebKit. Set LIVE=1 after deployment. Include pickup.webp and checkout-test.json alongside the original public files when deploying.

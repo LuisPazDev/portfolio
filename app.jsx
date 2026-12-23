@@ -1,3 +1,4 @@
+import Replay from "./intro.jsx";
 import React, { useState, useRef, useEffect } from "react";
 import { createRoot } from "react-dom/client";
 import { review, classify, csv, usd } from "./logic.mjs";
@@ -370,3 +371,4 @@ function App() {
   );
 }
 createRoot(document.querySelector("#root")).render(<App />);
+createRoot(document.querySelector("#replay")).render(<Replay />);
