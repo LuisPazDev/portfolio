@@ -3,57 +3,87 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Luis Paz Dev | Workflow automation &amp; API integrations</title>
+    <title>Luis Paz Dev | Ecommerce automation &amp; API integrations</title>
     <meta
       name="description"
-      content="Test three sample workflows for invoice review, online order pricing and CRM data cleanup. Luis Paz, independent project lead in Irving, Texas."
+      content="Explore working examples of checkout fixes, order sync and CRM cleanup for online stores and agencies. Luis Paz Dev, Irving, Texas."
     />
     <meta name="theme-color" content="#102b32" />
     <link rel="icon" href="mark.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body id="top">
-    <a href="#work" class="skip">Skip to projects</a>
+    <a href="#projects" class="skip">Skip to projects</a>
     <div class="night">
       <header class="wrap">
         <a href="#top" class="logo"
           ><img src="mark.svg" alt="" width="36" height="36" />Luis Paz Dev</a
         >
         <nav>
-          <a href="#work">Work</a><a href="#about">About</a
+          <a href="#projects">Work</a><a href="#about">About</a
           ><a class="outline" href="#contact">Contact</a>
         </nav>
       </header>
       <div class="wrap hero">
-        <div>
-          <div class="label">Workflow automation &amp; API integrations</div>
-          <h1>
-            Tools for orders,<br class="large" /> invoices and <em>CRM data.</em>
-          </h1>
-          <p>
-            I build custom tools for small businesses and agencies to verify order totals, flag duplicate invoices and prepare contacts for import.
-          </p>
-          <a class="primary" href="#work">Try the demos ↓</a
-          ><a class="quiet" href="#contact">Discuss a project</a>
+        <div class="pitch">
+          <div class="label">Ecommerce &amp; automation</div>
+          <h1>One order.<br><em>One CRM record.</em></h1>
+          <p>I help stores and agencies fix checkout errors, prevent duplicate orders and keep customer records in sync.</p>
+          <div class="heroActions"><a class="primary" href="#contact">Discuss a project</a><a class="quiet" href="#projects">View work ↓</a></div>
+          <div class="by"><img src="portrait.png" width="48" height="48" alt="Luis Paz"><div><b>Luis Paz</b><span>Irving, Texas · English &amp; Spanish</span></div></div>
         </div>
-        <aside>
-          <img width="208" height="208" src="portrait.png" alt="Luis Paz" /><b
-            >Luis Paz</b
-          >Irving, Texas · English &amp; Spanish
-        </aside>
+        <div id="replay"><noscript>Enable JavaScript to retry a simulated order.</noscript></div>
       </div>
     </div>
-    <main class="wrap work" id="work">
+    <main>
+    <section class="wrap cases09" id="projects">
       <div class="label">Selected work</div>
+      <h2>From checkout to order history</h2>
+      <p>Two independent demos. Use sample data to try the checkout and download a receipt. No payments or real orders.</p>
+      <div class="duo">
+        <section class="example">
+          <div class="cover sneaker"><img src="sporthome.webp" alt="Chalk and orange Motion 01 shoes"></div>
+          <div class="narrative">
+            <div class="label">01　/　Pricing API</div>
+            <h3>EasyShoes</h3>
+            <p>What if the price in a shopper’s bag is wrong? The server recalculates the quote. If the totals disagree, the shopper keeps the bag and can retry.</p>
+            <details><summary>Reproduce the check</summary><p>Choose Motion 01 in size 8. Add a second pair. Confirm the $196.00 total and download the order JSON. The amount is stored as 19,600 cents.</p></details>
+            <div class="caseLinks"><a href="https://luispazdev.github.io/easyshoes-fe/">Try the store</a><a href="https://github.com/LuisPazDev/easyshoes-fe">Source code</a></div>
+          </div>
+        </section>
+        <section class="example">
+          <div class="cover"><img src="pickup.webp" alt="Pizza and drinks at a shared table"></div>
+          <div class="narrative">
+            <div class="label">02　/　Pickup scheduling</div>
+            <h3>PizzApp</h3>
+            <p>A pickup slot can expire while someone is ordering. The checkout checks it again before confirmation and keeps the cart intact if the time has passed.</p>
+            <details><summary>Reproduce the check</summary><p>Choose a 12-inch Garden pie and the tea suggestion. Enter a fictional name and select a time. Expect $21.84 including sample tax. Reload and open Last order to export the same receipt again.</p></details>
+            <div class="caseLinks"><a href="https://luispazdev.github.io/pizzapp/">Try the menu</a><a href="https://github.com/LuisPazDev/pizzapp">Source code</a></div>
+          </div>
+        </section>
+      </div>
+      <section class="proof" id="integration">
+        <div><div class="label">Integration test · Local lab</div>
+          <h3>WooCommerce to Tryton CRM</h3>
+          <p>Could a second sync create an extra opportunity? I placed one synthetic order and ran the import twice.</p>
+          <a href="checkout-test.json" download>Download test results ↓</a>
+        </div>
+        <div>
+          <div class="result09"><b>1</b> order <span>→</span> <b>2</b> syncs <span>→</span> <b>1</b> CRM entry</div>
+          <p>WooCommerce saved order #37 for $98.00. Both API checks returned the same Tryton opportunity, #5, and the same amount.</p>
+          <p>Both systems ran locally with test data. The retry demo above runs in your browser. No payment was collected.</p>
+          <a href="#top">Retry a sample order ↑</a>
+        </div>
+      </section>
+    </section>
+    <section class="wrap work" id="work">
+      <div class="label">More working examples</div>
       <h2>Test a workflow</h2>
-      <p>
-        Three portfolio demos with sample data. No sign-in, uploads or real
-        transactions.
-      </p>
+      <p>Review an invoice, request a live demo quote or prepare sample contacts for import.</p>
       <div id="root">
         <noscript>Enable JavaScript to use the demos.</noscript>
       </div>
-    </main>
+    </section></main>
     <div class="night">
       <section class="wrap end">
         <div id="about">
@@ -72,7 +102,7 @@
         </div>
         <div id="contact">
           <div class="label">Contact</div>
-          <h2>What slows your team down?</h2>
+          <h2>Where does your order get stuck?</h2>
           <p>
             Tell me which tools you use, where the process breaks and what a
             correct result looks like. A fictional example is enough.
