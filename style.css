@@ -676,3 +676,33 @@ code{white-space:pre-wrap}
  .result09 b{font-size:20px}
  .result09 span{margin-inline:0}
 }
+
+/* Paths from a business problem to a working example. */
+.solutions {padding:60px 0 48px;border-bottom:1px solid var(--rule)}
+.paths {display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin-top:32px}
+.paths>div {display:flex;flex-direction:column;border-top:3px solid var(--jade);padding-top:18px}
+.paths h3 {font-size:25px;letter-spacing:-.035em;margin:0}
+.paths a,.moreWork a {color:var(--jade);margin-top:auto;padding:10px 0}
+.moreWork {margin-top:36px;background:#e0f1e9;padding:24px 28px;border-radius:14px;display:flex;align-items:center;gap:24px}
+.moreWork p {margin:4px 0 0}
+.moreWork a {flex:none;margin:0}
+blockquote {margin:0 0 24px;padding:0 0 0 16px;border-left:3px solid var(--mint);font-size:16px;color:#d3e1df}
+blockquote b {color:var(--mint)}
+.heroActions {flex-wrap:wrap}
+@media(max-width:780px){
+ .paths {grid-template-columns:1fr;gap:22px;margin-top:24px}
+ .paths p {margin-bottom:2px}
+ .solutions {padding:36px 0}
+ .moreWork {display:block;padding:20px}
+ .moreWork a {display:inline-block;margin-top:8px}
+ footer a {padding:6px 0}
+}
+@media(max-width:480px){
+ nav a:first-child {display:none}
+ .hero .pitch .label {font-size:11px;letter-spacing:.06em}
+ .heroActions a {padding:14px 10px}
+}
+@media(max-width:360px){
+ .heroActions a {font-size:12px;padding:14px 7px}
+ footer {gap:9px}
+}
