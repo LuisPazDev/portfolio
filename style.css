@@ -781,3 +781,22 @@ body>.night:first-of-type{background:radial-gradient(ellipse at 83% 45%,#205855,
 .end{align-items:center}
 @media(max-width:1000px){.proof{grid-template-columns:1fr;gap:22px}.proof #replay{width:min(100%,510px)}.choices button{padding:12px}.end{grid-template-columns:1fr;gap:32px}}
 @media(max-width:780px){.hero{grid-template-columns:100%;gap:30px;padding:32px 0 42px}.hero .pitch h1{font-size:clamp(33px,10.3vw,58px)}.hero .by{margin-top:24px}.showcase{padding:8px;border-radius:16px}.choices{margin-bottom:8px}.choices button{font-size:14px;padding:12px 10px}.showcase span{font-size:15px;padding:12px 5px 5px}.end{padding:42px 0}#contact{padding:19px}.proof{grid-template-columns:100%;padding:16px}.person img{width:68px;height:68px}}
+
+/* Direct access to the six public demos */
+.solutions .paths{gap:18px;align-items:stretch}
+.paths>div{border:1px solid var(--rule);border-radius:18px;background:white;padding:0;overflow:hidden}
+.paths h3{background:#e1f2ea;display:flex;align-items:center;gap:12px;font-size:clamp(19px,1.85vw,23px);padding:21px}
+.paths svg{width:24px;height:24px;stroke:var(--jade);stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.paths a{position:relative;display:block;padding:20px 36px 20px 21px;margin:0;flex:1;font-size:18px;line-height:1.35}
+.paths a+a{border-top:1px solid var(--rule)}
+.paths a::after{content:"↗";position:absolute;top:20px;right:17px}
+.paths small{display:block;font:15px/1.45 Arial,sans-serif;color:#405956;margin-top:4px}
+.paths a:hover,.paths a:focus-visible{background:#f1faf6;text-decoration:none;outline-offset:-4px}
+.brief24{margin:0 0 22px;color:var(--mint)}
+.brief24 summary{cursor:pointer;font-weight:bold;padding:10px 0}
+.brief24 p{font-size:16px}
+.moreWork b,.moreWork p{color:var(--night)}
+@media(max-width:930px){.paths h3{padding:16px 12px;gap:7px;font-size:18px}.paths a{padding:15px 28px 15px 14px}.paths a::after{top:15px;right:12px}}
+@media(max-width:780px){.solutions .paths{gap:12px}.paths h3{padding:12px 16px}.paths a{font-size:16px;padding:11px 28px 11px 16px}.paths small{font-size:14px;margin-top:2px}.paths a::after{top:10px}}
+@media(max-width:480px){nav a:first-child{display:inline-flex}nav{gap:12px}.logo{gap:6px;font-size:17px}nav a{font-size:14px}nav .outline{padding:10px}.heroActions a{font-size:14px;padding:13px 10px}}
+@media(max-width:360px){nav{gap:8px}.logo img{width:26px;height:26px}.logo{font-size:15px}.heroActions a{font-size:12px;padding:13px 8px}nav a{font-size:13px}nav .outline{padding:8px}}
