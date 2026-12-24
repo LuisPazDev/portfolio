@@ -758,3 +758,26 @@ blockquote b {color:var(--mint)}
 @media(max-width:780px){.demos22{grid-template-columns:1fr}.demos22 a{display:grid;grid-template-columns:34% 1fr;align-items:center}.demos22 img{border:none}}
 @media(max-width:525px){.demos22 a{grid-template-columns:1fr}.demos22 img{border-bottom:1px solid var(--rule)}}
 
+
+/* Project preview and personal introduction */
+body>.night:first-of-type{background:radial-gradient(ellipse at 83% 45%,#205855,transparent 58%),#0b252e}
+.hero{grid-template-columns:46% 49%;gap:5%;padding:58px 0 72px}
+.hero .pitch h1{font-size:clamp(40px,4.9vw,63px);letter-spacing:-.06em}
+.showcase{border:1px solid #ffffff38;background:#ffffff0c;border-radius:22px;padding:12px;box-shadow:0 22px 54px #00151c50;min-width:0}
+.choices{display:flex;gap:4px;margin-bottom:12px}
+.choices button{padding:12px 18px;background:transparent;color:#fff;border:0;border-radius:12px;font-size:15px}
+.choices button[aria-pressed=true]{color:#102b32;background:#9deac6}
+.showcase img{display:block;width:100%;height:auto;aspect-ratio:1.41;object-fit:cover;object-position:top;border-radius:12px}
+.showcase span{display:block;padding:15px 6px 4px;color:#bcf8db}
+.proof{grid-template-columns:48% 46%;gap:6%;align-items:center}
+.proof #replay:before{display:none}
+.proof .replay{box-shadow:0 14px 30px #0e453515}
+.person{display:flex;align-items:center;gap:22px}
+.person img{border-radius:50%;object-fit:cover}
+.person h2{margin:4px 0}
+#about>a{color:var(--mint)}
+#about p{margin:20px 0}
+#contact{background:#ffffff09;border:1px solid #ffffff29;border-radius:18px;padding:28px}
+.end{align-items:center}
+@media(max-width:1000px){.proof{grid-template-columns:1fr;gap:22px}.proof #replay{width:min(100%,510px)}.choices button{padding:12px}.end{grid-template-columns:1fr;gap:32px}}
+@media(max-width:780px){.hero{grid-template-columns:100%;gap:30px;padding:32px 0 42px}.hero .pitch h1{font-size:clamp(33px,10.3vw,58px)}.hero .by{margin-top:24px}.showcase{padding:8px;border-radius:16px}.choices{margin-bottom:8px}.choices button{font-size:14px;padding:12px 10px}.showcase span{font-size:15px;padding:12px 5px 5px}.end{padding:42px 0}#contact{padding:19px}.proof{grid-template-columns:100%;padding:16px}.person img{width:68px;height:68px}}

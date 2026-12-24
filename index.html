@@ -10,14 +10,14 @@
     />
     <link rel="canonical" href="https://luispazdev.github.io/portfolio/" />
     <meta property="og:title" content="Luis Paz Dev | Web development for stores and agencies" />
-    <meta property="og:description" content="Try a return, track a pizza from the kitchen or replay an order sync with sample data." />
+    <meta property="og:description" content="Explore retail, restaurant ordering and CRM demos built by Luis Paz in Irving, Texas." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://luispazdev.github.io/portfolio/" />
-    <meta property="og:image" content="https://luispazdev.github.io/portfolio/portrait.jpg" />
-    <meta property="og:image:alt" content="Luis Paz, independent web developer in Texas" />
+    <meta property="og:image" content="https://luispazdev.github.io/portfolio/easyshoes.jpg" />
+    <meta property="og:image:alt" content="EasyShoes retail demo by Luis Paz" />
     <meta name="theme-color" content="#102b32" />
     <link rel="icon" href="mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="style.css?v=work22" />
+    <link rel="stylesheet" href="style.css?v=studio23" />
   </head>
   <body id="top">
     <a href="#projects" class="skip">Skip to projects</a>
@@ -34,18 +34,27 @@
       <div class="wrap hero">
         <div class="pitch">
           <div class="label">Independent web developer · Texas</div>
-          <h1>Online orders.<br><em>Connected tools.</em></h1>
-          <p>I build storefronts and ordering tools for stores, restaurants and agencies. I connect checkout to inventory and CRMs, and build tools for reviewing invoices and customer data.</p>
-          <div class="heroActions"><a class="primary" href="https://www.linkedin.com/in/luispazdev/">Message on LinkedIn</a><a class="quiet" href="#projects">View demos ↓</a></div>
+          <h1>Online stores.<br><em>Connected tools.</em></h1>
+          <p>I build online stores and restaurant ordering systems that keep inventory, kitchen tickets and customer records in sync.</p>
+          <div class="heroActions"><a class="primary" href="https://www.linkedin.com/in/luispazdev/">Discuss a project ↗</a><a class="quiet" href="#projects">View all demos ↓</a></div>
           <div class="by"><img src="portrait.jpg" width="48" height="48" alt="Luis Paz"><div><b>Luis Paz</b><span>Irving, Texas · English &amp; Spanish</span></div></div>
         </div>
-        <div id="replay"><noscript>Enable JavaScript to retry a simulated order.</noscript></div>
+        <div class="showcase" role="group" aria-label="Preview a project">
+          <div class="choices">
+            <button type="button" aria-pressed="true">Retail</button>
+            <button type="button" aria-pressed="false">Restaurant</button>
+            <button type="button" aria-pressed="false">CRM</button>
+          </div>
+          <a href="https://luispazdev.github.io/easyshoes-fe/"><img src="easyshoes.jpg" alt="EasyShoes storefront"><span>Explore EasyShoes ↗</span></a>
+          <a hidden href="https://luispazdev.github.io/pizzapp/"><img src="pizzapp.jpg" alt="PizzApp ordering menu"><span>Explore PizzApp ↗</span></a>
+          <a hidden href="lab.html#contacts"><img src="people.jpg" alt="Customer record comparison"><span>Explore CRM cleanup ↗</span></a>
+        </div>
       </div>
     </div>
     <main>
     <section class="wrap solutions" id="services" aria-labelledby="solutions-title">
       <div class="label">Services</div>
-      <h2 id="solutions-title">Where does your workflow break?</h2>
+      <h2 id="solutions-title">From checkout to the back office</h2>
       <div class="paths">
         <div><h3>Online ordering</h3><p>Build a mobile checkout, handle returns or give kitchen staff a queue they can update as orders come in.</p><a href="#projects">Explore both demos ↓</a></div>
         <div><h3>API integrations</h3><p>Connect your store to your CRM and make sure a retry won’t create a second sales opportunity.</p><a href="#integration">See the sync test ↓</a></div>
@@ -87,13 +96,12 @@
           <h3>WooCommerce to Tryton CRM</h3>
           <p>Could a second sync create an extra opportunity? I placed one synthetic order and ran the import twice.</p>
           <a href="checkout-test.json" download>Download test results ↓</a>
-        </div>
-        <div>
           <div class="result09"><b>1</b> order <span>→</span> <b>2</b> syncs <span>→</span> <b>1</b> CRM entry</div>
           <p>WooCommerce saved order #37 for $98.00. Both API checks returned the same Tryton opportunity, #5, and the same amount.</p>
-          <p>Both systems ran locally with test data. The retry demo above runs in your browser. No payment was collected.</p>
+          <p>Both systems ran locally with test data. The retry demo runs in your browser. No payment was collected.</p>
           <a href="lab.html#sync">Simulate a lost confirmation →</a>
         </div>
+        <div id="replay"><noscript>Enable JavaScript to retry a simulated order.</noscript></div>
       </section>
     </section>
     <section class="wrap work" id="work">
@@ -118,18 +126,14 @@
     <div class="night">
       <section class="wrap end">
         <div id="about">
-          <div class="label">About</div>
-          <h2>Who you’ll work with</h2>
-          <p>
-            I’m Luis Paz, an independent web developer in Irving, Texas. I build responsive interfaces and API integrations with JavaScript, React and Node.js. I work remotely with U.S. businesses and can work under an agency’s brand.
-          </p>
-          <p>
-            We agree on a first deliverable, a test for success and what data I can access. I use ChatGPT and Codex for development and testing only as agreed with you.
-          </p>
+          <div class="person"><img src="portrait.jpg" width="84" height="84" alt="Luis Paz"><div><div class="label">About</div><h2>Hi, I’m Luis.</h2></div></div>
+          <p>I’m an independent web developer based in Irving, Texas. I work directly with U.S. businesses and build under an agency’s brand when the project calls for it.</p>
+          <p>I build responsive interfaces and API integrations with JavaScript, React and Node.js. Before we start, we’ll pick one task to improve and agree on how to test it. For a store, that might mean making sure a returned item goes back into stock exactly once.</p>
+          <a href="https://github.com/LuisPazDev">See my work on GitHub ↗</a>
         </div>
         <div id="contact">
           <div class="label">Contact</div>
-          <h2>Tell me what’s getting stuck</h2>
+          <h2>What would you like to improve?</h2>
           <p>
             Send a short LinkedIn message with the tools you use, what went wrong and what you expected. Leave out passwords and customer data. I’ll suggest a first step and how to test it.
           </p>
@@ -145,6 +149,16 @@
         ><a href="#top">Back to top ↑</a>
       </footer>
     </div>
+    <script>
+      const choices = document.querySelectorAll('.choices button');
+      const previews = document.querySelectorAll('.showcase a');
+      choices.forEach((button, i) => button.addEventListener('click', () => {
+        choices.forEach((choice, j) => {
+          choice.setAttribute('aria-pressed', String(i === j));
+          previews[j].hidden = i !== j;
+        });
+      }));
+    </script>
     <script src="folio.js?v=work22"></script>
   </body>
 </html>
