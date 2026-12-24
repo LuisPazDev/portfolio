@@ -31,3 +31,16 @@ The [integration evidence](checkout-test.json) is a separate snapshot from a loc
 [EasyShoes](https://luispazdev.github.io/easyshoes-fe/) and [PizzApp](https://luispazdev.github.io/pizzapp/) demonstrate pricing and pickup flows independently of the private lab.
 
 Run node --test logic.test.mjs replay.test.mjs, npm run build and python check_intro.py. Set ENGINE=webkit for WebKit. Set LIVE=1 after deployment. Include pickup.webp and checkout-test.json alongside the original public files when deploying.
+
+## Recover a workflow locally
+
+Use Node 24 and Python 3. From this directory run npm ci, npm run build and python3 -m http.server 8080 --bind 127.0.0.1. Open /lab.html on localhost. Run node --test *.test.mjs and python3 test_sync.py separately.
+
+- Send A, reload, retry A, change its total and send B. Expect two saved orders for $196 and a held conflict. Reset ledger removes the synthetic history. This single-browser model uses local storage. A separate SQLite test starts independent worker processes against a temporary destination. Commit → lose response → restart → replay → read back two unique rows and six attempts. This test does not run WooCommerce or Tryton.
+- Compare the original and reordered CSV examples. Expect $465.50, then $475.50 after approval. Use the CSV editor for fictional records, with the four sample columns in any order. Up to 250 rows, unquoted fields, integer cents, v1 posting and v2 replacement only. No real files or client data. Download the decision log.
+- Review 24 fictional contacts. Sample US phone numbers are formatted with country code 1. Keep one valid shared email separate, reload and undo. Expect 15 ready again. Inspect the CSV as text to preserve IDs. Reset decisions clears this sample only.
+
+Approval is linked to vendor, document, revision and both amounts. Exported +1 phone cells have a leading apostrophe to keep spreadsheet applications from interpreting them as formulas. Read IDs and phone numbers as text.
+
+### Local file exercises
+In lab.html use the invoice editor or the contact sample download. Choose only synthetic unquoted CSV files of at most 24 KB and 250 rows. Headers can be reordered. Invoice columns: vendor,document,cents,revision. Contact columns: id,name,email,company,phone. Use numeric IDs, example.org and fictional 214-555-01xx phone numbers. The contact exercise uses a temporary review queue for uploaded samples. Only decisions on the original example are saved between sessions. The browser never posts these files. Worksheet formulas are plain text on export. For static builds include lab.html, lab.css, lab.mjs, batches.mjs, logic.mjs and contacts.json alongside the current home-page assets.
