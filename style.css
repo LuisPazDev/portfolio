@@ -746,3 +746,15 @@ blockquote b {color:var(--mint)}
 @media(min-width:781px){.hero .pitch h1{font-size:clamp(42px,5.1vw,72px)}}
 @media(max-width:390px){.hero .pitch h1{font-size:9.65vw}.caseLinks a:first-child{padding:10px;font-size:14px}}
 
+
+.demos22{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0 44px}
+.demos22 a{background:white;border:1px solid var(--rule);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;color:var(--night);text-decoration:none}
+.demos22 a:hover,.demos22 a:focus-visible{border-color:var(--jade);box-shadow:0 6px 22px #102b3214}
+.demos22 img{width:100%;height:auto;display:block;border-bottom:1px solid var(--rule)}
+.demos22 a div{display:flex;flex-direction:column;flex:1;padding:20px}
+.demos22 b{font-size:21px;letter-spacing:-.04em}
+.demos22 a p{font-size:16px;font-weight:400;margin:8px 0 20px;color:var(--gray)}
+.demos22 span{margin-top:auto;color:var(--jade);font-size:15px;font-weight:bold}
+@media(max-width:780px){.demos22{grid-template-columns:1fr}.demos22 a{display:grid;grid-template-columns:34% 1fr;align-items:center}.demos22 img{border:none}}
+@media(max-width:525px){.demos22 a{grid-template-columns:1fr}.demos22 img{border-bottom:1px solid var(--rule)}}
+

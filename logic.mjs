@@ -20,7 +20,7 @@ export function review({
       reason = "New invoice";
     if (!name) {
       status = "Held";
-      reason = "Missing customer";
+      reason = "Missing supplier";
     } else if (existing) {
       if (existing.amount === amount && existing.name === name) {
         status = "Skipped";
@@ -35,7 +35,7 @@ export function review({
       }
     } else {
       ledger.set(id, { name, amount });
-      if (index === 3) reason = "Customer supplied";
+      if (index === 3) reason = "Supplier supplied";
     }
     return { id, name, amount, status, reason };
   });
