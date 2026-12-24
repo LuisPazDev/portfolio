@@ -17,8 +17,8 @@
     <meta property="og:image:alt" content="EasyShoes retail demo by Luis Paz" />
     <meta name="theme-color" content="#102b32" />
     <link rel="icon" href="mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="style.css?v=work24" />
-  </head>
+    <link rel="stylesheet" href="style.css?v=work25" />
+  <link rel="alternate" hreflang="en" href="https://luispazdev.github.io/portfolio/"><link rel="alternate" hreflang="es" href="https://luispazdev.github.io/portfolio/es.html"></head>
   <body id="top">
     <a href="#services" class="skip">Skip to projects</a>
     <div class="night">
@@ -29,14 +29,14 @@
         <nav>
           <a href="#services">Work</a><a href="#about">About</a
           ><a class="outline" href="#contact">Contact</a>
-        </nav>
+        <a class="lang25" hreflang="es" href="es.html" lang="es" aria-label="Español">ES</a></nav>
       </header>
       <div class="wrap hero">
         <div class="pitch">
           <div class="label">Independent web developer · Texas</div>
           <h1>Online stores.<br><em>Connected tools.</em></h1>
           <p>I build storefronts, ordering systems and API integrations for businesses and agencies. Try a return, track a kitchen ticket or clean up a CRM import.</p>
-          <div class="heroActions"><a class="primary" href="https://www.linkedin.com/in/luispazdev/">Discuss a project ↗</a><a class="quiet" href="#services">View all 6 demos ↓</a></div>
+          <div class="heroActions"><a class="primary" href="#contact">Discuss a project ↓</a><a class="quiet" href="#services">View all 6 demos ↓</a></div>
           <div class="by"><img src="portrait.jpg" width="48" height="48" alt="Luis Paz"><div><b>Luis Paz</b><span>Irving, Texas · English &amp; Spanish</span></div></div>
         </div>
         <div class="showcase" role="group" aria-label="Preview a project">
@@ -59,18 +59,18 @@
       <div class="paths">
         <div>
           <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h3l3 13h11l3-9H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>Online ordering</h3>
-          <a href="https://luispazdev.github.io/easyshoes-fe/">EasyShoes <small>Return a pair and check stock by size.</small></a>
-          <a href="https://luispazdev.github.io/pizzapp/">PizzApp <small>Follow an order from oven to pickup.</small></a>
+          <a href="https://luispazdev.github.io/easyshoes-fe/">EasyShoes <small>Return a pair and check stock by size.</small></a><a class="read25" href="retail.html" aria-label="Read the case study for EasyShoes">Read case study</a>
+          <a href="https://luispazdev.github.io/pizzapp/">PizzApp <small>Follow an order from oven to pickup.</small></a><a class="read25" href="kitchen.html" aria-label="Read the case study for PizzApp">Read case study</a>
         </div>
         <div>
           <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h17l-4-4m5 14H4l4 4M3 7l4 4m14 6-4-4"/></svg>APIs &amp; dashboards</h3>
-          <a href="lab.html#sync">Order recovery <small>Retry a sync without a duplicate sale.</small></a>
-          <a href="https://luispazdev.github.io/weatherdashboard/">Texas Weather <small>Compare live readings at four stations.</small></a>
+          <a href="lab.html#sync">Order recovery <small>Retry a sync without a duplicate sale.</small></a><a class="read25" href="recovery.html" aria-label="Read the case study for Order recovery">Read case study</a>
+          <a href="https://luispazdev.github.io/weatherdashboard/">Texas Weather <small>Compare live readings at four stations.</small></a><a class="read25" href="weather.html" aria-label="Read the case study for Texas Weather">Read case study</a>
         </div>
         <div>
           <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11m3-6 2 2 4-4"/></svg>Data quality</h3>
-          <a href="lab.html#invoices">Invoice review <small>Catch duplicate bills before approval.</small></a>
-          <a href="lab.html#contacts">CRM cleanup <small>Merge two contacts, then undo it.</small></a>
+          <a href="lab.html#invoices">Invoice review <small>Catch duplicate bills before approval.</small></a><a class="read25" href="billing.html" aria-label="Read the case study for Invoice review">Read case study</a>
+          <a href="lab.html#contacts">CRM cleanup <small>Merge two contacts, then undo it.</small></a><a class="read25" href="crm.html" aria-label="Read the case study for CRM cleanup">Read case study</a>
         </div>
       </div>
     </section>
@@ -154,12 +154,14 @@
             <p>For a new build, describe the person using it and the task they need to complete. For a fix, share the steps that reproduce it.</p>
             <blockquote><b>Example for an agency</b><br>“Our client uses WooCommerce. When a sync times out, the CRM gets two leads. Can you handle retries under our brand?”</blockquote>
           </details>
-          <a class="primary" href="https://www.linkedin.com/in/luispazdev/"
-            >Message Luis on LinkedIn</a
-          >
-        </div>
-      </section>
-      <footer class="wrap">
+          <form id="inquiry" hidden>
+<label>Reply email<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+<label>What should change?<textarea name="message" minlength="15" maxlength="1200" rows="4" required placeholder="Describe your project in 15–1,200 characters."></textarea></label>
+<label class="trap25">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+<label class="consent25"><input type="checkbox" name="consent" required>I agree to Luis Paz Dev storing my email and message privately to respond to this inquiry.</label>
+<button class="primary" type="submit">Send inquiry ↗</button><div role="status" aria-live="polite"></div></form>
+<a href="https://www.linkedin.com/in/luispazdev/">Message Luis on LinkedIn ↗</a>
+<script src="inquiry.js?v=25" defer></script></div></section><footer class="wrap">
         <span>Luis Paz Dev · Irving, TX</span
         ><a href="https://github.com/LuisPazDev">GitHub profile</a><a href="https://github.com/LuisPazDev/portfolio">Portfolio source</a
         ><a href="#top">Back to top ↑</a>
