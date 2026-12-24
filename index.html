@@ -6,18 +6,18 @@
     <title>Luis Paz Dev | Texas Web Developer | Ecommerce &amp; API Integrations</title>
     <meta
       name="description"
-      content="Explore working examples of checkout fixes, order sync and CRM cleanup for online stores and agencies. Luis Paz Dev, Irving, Texas."
+      content="Explore a retail storefront, a restaurant kitchen board and CRM integrations by Luis Paz, an independent web developer in Irving, Texas."
     />
     <link rel="canonical" href="https://luispazdev.github.io/portfolio/" />
     <meta property="og:title" content="Luis Paz Dev | Web development for stores and agencies" />
-    <meta property="og:description" content="Try a checkout, retry an order sync and see how to catch duplicate invoices before import." />
+    <meta property="og:description" content="Try a return, track a pizza from the kitchen or replay an order sync with sample data." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://luispazdev.github.io/portfolio/" />
     <meta property="og:image" content="https://luispazdev.github.io/portfolio/portrait.jpg" />
     <meta property="og:image:alt" content="Luis Paz, independent web developer in Texas" />
     <meta name="theme-color" content="#102b32" />
     <link rel="icon" href="mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="style.css?v=workflows3" />
+    <link rel="stylesheet" href="style.css?v=commerce20" />
   </head>
   <body id="top">
     <a href="#projects" class="skip">Skip to projects</a>
@@ -34,9 +34,9 @@
       <div class="wrap hero">
         <div class="pitch">
           <div class="label">Independent web developer · Texas</div>
-          <h1>One order.<br><em>One CRM record.</em></h1>
-          <p>I fix checkout issues and connect online stores to CRMs so orders arrive once, even after a retry.</p>
-          <div class="heroActions"><a class="primary" href="https://www.linkedin.com/in/luispazdev/">Message on LinkedIn</a><a class="quiet" href="#services">View demos ↓</a></div>
+          <h1>Online orders.<br><em>Connected tools.</em></h1>
+          <p>I build storefronts and ordering tools for stores, restaurants and agencies. I connect checkout to inventory, staff dashboards and CRMs.</p>
+          <div class="heroActions"><a class="primary" href="https://www.linkedin.com/in/luispazdev/">Message on LinkedIn</a><a class="quiet" href="#projects">View demos ↓</a></div>
           <div class="by"><img src="portrait.jpg" width="48" height="48" alt="Luis Paz"><div><b>Luis Paz</b><span>Irving, Texas · English &amp; Spanish</span></div></div>
         </div>
         <div id="replay"><noscript>Enable JavaScript to retry a simulated order.</noscript></div>
@@ -47,39 +47,43 @@
       <div class="label">Services</div>
       <h2 id="solutions-title">Where does your workflow break?</h2>
       <div class="paths">
-        <div><h3>Checkout fixes</h3><p>Fix mobile layouts, cart errors and price mismatches so shoppers can finish an order.</p><a href="#projects">See two checkouts ↓</a></div>
+        <div><h3>Online ordering</h3><p>Build a mobile checkout, handle returns or give kitchen staff a queue they can update as orders come in.</p><a href="#projects">Explore both demos ↓</a></div>
         <div><h3>API integrations</h3><p>Connect your store to your CRM and make sure a retry won’t create a second sales opportunity.</p><a href="#integration">See the sync test ↓</a></div>
         <div><h3>Data cleanup</h3><p>Flag duplicate invoices and incomplete contacts before they reach your accounting system or CRM.</p><a href="#invoices">Review sample data ↓</a></div>
       </div>
     </section>
     <section class="wrap cases09" id="projects">
-      <div class="label">Selected work</div>
-      <h2>From checkout to order history</h2>
-      <p>Two independent demos. Use sample data to try the checkout and download a receipt. No payments or real orders.</p>
+      <div class="label">Selected work · Interactive demos</div>
+      <h2>What happens after checkout?</h2>
+      <p>Place a sample order, then switch to the staff view. Explore both sides in the same browser with fictional data and simulated payments.</p>
       <div class="duo">
-        <section class="example">
-          <div class="cover sneaker"><img src="sporthome.webp" alt="Chalk and orange Motion 01 shoes"></div>
+        <section class="example" id="easyshoes">
+          <a class="cover" href="https://luispazdev.github.io/easyshoes-fe/"><img src="easyshoes.jpg" width="1280" height="926" alt="Open EasyShoes, a sneaker store with a searchable catalog"></a>
           <div class="narrative">
-            <div class="label">01　/　Pricing API</div>
+            <div class="label">01 / Retail &amp; inventory</div>
             <h3>EasyShoes</h3>
-            <p>What if the price in a shopper’s bag is wrong? The server recalculates the quote. If the totals disagree, the shopper keeps the bag and can retry.</p>
-            <details><summary>Try it step by step</summary><p>Choose Motion 01 in size 8. Add a second pair. Confirm the $196.00 total and download the order JSON. The amount is stored as 19,600 cents.</p></details>
-            <div class="caseLinks"><a href="https://luispazdev.github.io/easyshoes-fe/">Try the store</a><a href="https://github.com/LuisPazDev/easyshoes-fe">Source code</a></div>
+            <p>Can your team put a returned pair back in stock without updating a second spreadsheet?</p>
+            <ul><li>Filter 36 styles by size, color, price and availability. Save favorites and compare up to three pairs.</li><li>Test a declined payment, retry with the same bag and download an itemized invoice.</li><li>Manage stock, promotions, shipments and returns. Export orders as a CSV.</li></ul>
+            <details><summary>Try a purchase and return</summary><ol><li>Choose Motion 01, US size 8. Add it to the bag and press <b>+1</b>. Standard shipping with no coupon gives a total of <b>$196.00</b>.</li><li>Confirm the demo order. In <b>Admin</b>, advance it through Packed, Shipped and Delivered.</li><li>Open the ticket in <b>Orders</b> and request a return. Complete it in Admin and check size 8 under Catalog &amp; inventory.</li></ol><p>The original six styles use a live pricing API. Expanded carts use browser pricing. Inventory and fulfillment are simulated.</p></details>
+            <div class="caseLinks"><a href="https://luispazdev.github.io/easyshoes-fe/">Shop the demo ↗</a><a href="https://github.com/LuisPazDev/easyshoes-fe">Code &amp; tests</a></div>
           </div>
         </section>
-        <section class="example">
-          <div class="cover"><img src="pickup.webp" alt="Pizza and drinks at a shared table"></div>
+        <section class="example" id="pizzapp">
+          <a class="cover" href="https://luispazdev.github.io/pizzapp/" target="_blank" rel="noopener"><img src="pizzapp.jpg" width="1280" height="926" alt="Open PizzApp, a pizza menu with ordering and reservations"></a>
           <div class="narrative">
-            <div class="label">02　/　Pickup scheduling</div>
+            <div class="label">02 / Restaurant operations</div>
             <h3>PizzApp</h3>
-            <p>A pickup slot can expire while someone is ordering. The checkout checks it again before confirmation and keeps the cart intact if the time has passed.</p>
-            <details><summary>Try it step by step</summary><p>Choose a 12-inch Garden pie and the tea suggestion. Enter a fictional name and select a time. Expect $21.84 including sample tax. Reload and open Last order to export the same receipt again.</p></details>
-            <div class="caseLinks"><a href="https://luispazdev.github.io/pizzapp/">Try the menu</a><a href="https://github.com/LuisPazDev/pizzapp">Source code</a></div>
+            <p>Can a guest see when the kitchen starts their order without calling the restaurant?</p>
+            <ul><li>Customize a pizza, add a combo and schedule pickup or delivery in Dallas time.</li><li>Choose a table by party size, edit a reservation or join the waitlist.</li><li>Prioritize tickets, flag delays and review peak hours and preparation times.</li></ul>
+            <details><summary>Try a live kitchen update</summary><ol><li>Add a 12-inch Garden pie and citrus iced tea. With pickup, no coupon and zero tip, the demo total is <b>$21.84</b>.</li><li>Confirm the order and leave the tracker open. Return to this portfolio tab and open the <a href="https://luispazdev.github.io/pizzapp/#kitchen" target="_blank" rel="noopener">kitchen board in another tab</a>.</li><li>Move the ticket to <b>Preparing</b>. Return to the tracker to see the change. Add a ten-minute delay and check again.</li></ol><p>Both tabs must share browser storage. No ticket reaches a real restaurant.</p></details>
+            <div class="caseLinks"><a href="https://luispazdev.github.io/pizzapp/" target="_blank" rel="noopener">Order in a new tab ↗</a><a href="https://github.com/LuisPazDev/pizzapp">Code &amp; tests</a></div>
           </div>
         </section>
       </div>
+      <aside class="brief20"><div><b>Need something similar for your business?</b><p>Tell me which step costs your team time and what tools you already use. I’ll suggest a small first deliverable and a way to verify it.</p></div><a href="https://www.linkedin.com/in/luispazdev/">Discuss your project ↗</a></aside>
+
       <section class="proof" id="integration">
-        <div><div class="label">Integration test · Local lab</div>
+        <div><div class="label">Separate integration test · Local lab</div>
           <h3>WooCommerce to Tryton CRM</h3>
           <p>Could a second sync create an extra opportunity? I placed one synthetic order and ran the import twice.</p>
           <a href="checkout-test.json" download>Download test results ↓</a>
@@ -134,6 +138,6 @@
         ><a href="#top">Back to top ↑</a>
       </footer>
     </div>
-    <script src="folio.js?v=workflows3"></script>
+    <script src="folio.js?v=commerce20"></script>
   </body>
 </html>
