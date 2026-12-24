@@ -706,3 +706,23 @@ blockquote b {color:var(--mint)}
  .heroActions a {font-size:12px;padding:14px 7px}
  footer {gap:9px}
 }
+
+/* Keep the retry action in view and make demo links easier to tap. */
+.caseLinks {padding-top:6px;flex-wrap:wrap;gap:4px 12px}
+.caseLinks a {display:inline-flex;align-items:center;min-height:44px}
+@media (max-width: 780px) {
+  .hero {padding:22px 0 30px;gap:24px}
+  .hero .pitch h1 {margin:12px 0;font-size:clamp(34px,10.3vw,56px)}
+  .hero .pitch p {margin:0 0 16px;line-height:1.4}
+  .heroActions {margin-top:0}
+  .by {margin-top:16px}
+  .replay {padding:16px}
+  .sampleLine {margin:12px 0;padding:10px 0}
+  .route {gap:10px}
+  .replayBottom {margin-top:14px}
+}
+.labLinks{display:flex;flex-wrap:wrap;gap:4px 22px;margin:14px 0}
+.labLinks a,.proof a{display:inline-flex;align-items:center;min-height:44px;color:var(--jade)}
+:focus-visible{outline:3px solid #cd721e;outline-offset:4px}
+
+.work .moreWork,.work .moreWork b{color:#102b32}.work .moreWork p{color:#294c45}
