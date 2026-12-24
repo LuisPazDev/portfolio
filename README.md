@@ -14,9 +14,21 @@ A selection of interactive sample workflows for small businesses and agencies. T
 
 The invoice demo uses one fictional ledger with unique invoice IDs and explicit conflict decisions. The CRM demo detects issues in the included fixture only. Neither writes to a third-party system. The API demo calls the [EasyShoes backend](https://github.com/LuisPazDev/easyshoes-be) on demand using only product ID, size and quantity. It has no payment or order creation endpoint.
 
+## Retail and restaurant demos
+
+| [EasyShoes](https://luispazdev.github.io/easyshoes-fe/) | [PizzApp](https://luispazdev.github.io/pizzapp/) |
+| --- | --- |
+| [![EasyShoes storefront](easyshoes.jpg)](https://luispazdev.github.io/easyshoes-fe/) | [![PizzApp menu](pizzapp.jpg)](https://luispazdev.github.io/pizzapp/) |
+| Filter 36 styles, compare pairs and test a declined payment. Complete a shipment and a return to check inventory. [Code and tests](https://github.com/LuisPazDev/easyshoes-fe) | Build a pizza, schedule pickup and track a kitchen ticket across tabs. Test the reservation waitlist with a party of eight at half past the hour. [Code and tests](https://github.com/LuisPazDev/pizzapp) |
+
+The public demos use synthetic orders and browser storage. Each project includes a separate local HTTP and SQLite lab. No real merchant accounts or payment processors are connected.
+
+[Discuss a project on LinkedIn](https://www.linkedin.com/in/luispazdev/) with a short description of the workflow you need.
+
+
 ## Verify and build
 
-Use Node 22+, npm ci, node --test logic.test.mjs and npm run build. The main branch contains the React source. GitHub Pages serves the compiled folio.js, index.html, style.css, mark.svg, portrait.png, sporthome.webp, sample.csv and license notices from gh-pages.
+Use Node 22+, npm ci, node --test logic.test.mjs and npm run build. The main branch contains the React source. GitHub Pages serves the compiled folio.js, index.html, style.css, mark.svg, portrait.jpg, motion.webp, easyshoes.jpg, pizzapp.jpg, sample.csv and license notices from gh-pages.
 
 With Python Playwright and its browsers installed, run python test.py for local builds or LIVE=1 python test.py after deployment. ENGINE=webkit selects WebKit. The local test intercepts the portfolio origin to serve the build, injects a temporary catalog outage and checks recovery against the real demo API. Browser checks require network access to that service. CSV downloads are checked with Chromium.
 
@@ -28,9 +40,9 @@ The interactive receipt is a client-side simulation with fictional data. Its fir
 
 The [integration evidence](checkout-test.json) is a separate snapshot from a local WooCommerce and Tryton CRM lab. An automated browser submitted one synthetic order. The importer read WooCommerce orders with wc_get_orders and wc_get_order, mapped the order to a Tryton opportunity via JSON-RPC, then read the amount, reference, contact and state from Tryton. A second run matched the existing record. The lab used a single local writer and synthetic USD orders. It did not test hosted CRM credentials, real payments or production traffic.
 
-[EasyShoes](https://luispazdev.github.io/easyshoes-fe/) and [PizzApp](https://luispazdev.github.io/pizzapp/) demonstrate pricing and pickup flows independently of the private lab.
+[EasyShoes](https://luispazdev.github.io/easyshoes-fe/) and [PizzApp](https://luispazdev.github.io/pizzapp/) run independently of the local WooCommerce and Tryton lab.
 
-Run node --test logic.test.mjs replay.test.mjs, npm run build and python check_intro.py. Set ENGINE=webkit for WebKit. Set LIVE=1 after deployment. Include pickup.webp and checkout-test.json alongside the original public files when deploying.
+Run node --test logic.test.mjs replay.test.mjs, npm run build and python check_intro.py. Set ENGINE=webkit for WebKit. Set LIVE=1 after deployment. Include checkout-test.json alongside the original public files when deploying.
 
 ## Recover a workflow locally
 

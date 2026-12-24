@@ -223,8 +223,8 @@ function Pricing() {
       </div>
       <img
         className="shoe"
-        src="sporthome.webp"
-        alt="White Motion 01 sneaker with orange accents"
+        src="motion.webp"
+        alt="Cream Motion 01 sneakers with orange laces"
       />
       <div className="selects">
         <label>
@@ -292,7 +292,7 @@ const cases = [
     id: "orders",
     tab: "Order pricing",
     title: "Check a cart against live catalog prices.",
-    body: "The EasyShoes storefront sends selections to a pricing service. The server checks sizes and quantities and calculates the quote using its own catalog.",
+    body: "This EasyShoes example checks Motion 01 sizes and quantities against the pricing API. The original six styles use this service. Carts with newer styles use browser pricing.",
     action:
       "Choose a quantity, request a quote and inspect the response. Change the quantity to invalidate the old result.",
     note: "An updated educational store with a live demo API. It cannot charge a card or reserve stock.",
