@@ -77,7 +77,7 @@ function Invoice() {
         <File
           name="sample-ledger"
           rows={[
-            ["invoice", "customer", "amount_usd"],
+            ["invoice", "supplier", "amount_usd"],
             ...ledger.map((x) => [x.id, x.name, (x.amount / 100).toFixed(2)]),
           ]}
         >
@@ -282,7 +282,7 @@ const cases = [
     id: "invoices",
     tab: "Invoice review",
     title: "Catch a duplicate before it changes the total.",
-    body: "A batch of five submissions includes a repeat, an invoice without a customer and a price change. The ledger holds the two uncertain entries for review.",
+    body: "A batch of five submissions includes a repeat, an invoice without a supplier and a price change. The ledger holds the two uncertain entries for review.",
     action:
       "Replay the first invoice. Then approve the revised amount. The ledger should grow by $10, not $350.",
     note: "This demo checks structured records in your browser. It does not connect to accounting software.",
@@ -317,7 +317,7 @@ function App() {
     function open() {
       if (cases.some((x) => "#" + x.id === location.hash)) {
         set(current());
-        document.getElementById("work").scrollIntoView();
+        document.getElementById("root").scrollIntoView();
       }
     }
     open();

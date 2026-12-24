@@ -17,7 +17,7 @@
     <meta property="og:image:alt" content="Luis Paz, independent web developer in Texas" />
     <meta name="theme-color" content="#102b32" />
     <link rel="icon" href="mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="style.css?v=commerce20" />
+    <link rel="stylesheet" href="style.css?v=work22" />
   </head>
   <body id="top">
     <a href="#projects" class="skip">Skip to projects</a>
@@ -35,7 +35,7 @@
         <div class="pitch">
           <div class="label">Independent web developer · Texas</div>
           <h1>Online orders.<br><em>Connected tools.</em></h1>
-          <p>I build storefronts and ordering tools for stores, restaurants and agencies. I connect checkout to inventory, staff dashboards and CRMs.</p>
+          <p>I build storefronts and ordering tools for stores, restaurants and agencies. I connect checkout to inventory and CRMs, and build tools for reviewing invoices and customer data.</p>
           <div class="heroActions"><a class="primary" href="https://www.linkedin.com/in/luispazdev/">Message on LinkedIn</a><a class="quiet" href="#projects">View demos ↓</a></div>
           <div class="by"><img src="portrait.jpg" width="48" height="48" alt="Luis Paz"><div><b>Luis Paz</b><span>Irving, Texas · English &amp; Spanish</span></div></div>
         </div>
@@ -49,7 +49,7 @@
       <div class="paths">
         <div><h3>Online ordering</h3><p>Build a mobile checkout, handle returns or give kitchen staff a queue they can update as orders come in.</p><a href="#projects">Explore both demos ↓</a></div>
         <div><h3>API integrations</h3><p>Connect your store to your CRM and make sure a retry won’t create a second sales opportunity.</p><a href="#integration">See the sync test ↓</a></div>
-        <div><h3>Data cleanup</h3><p>Flag duplicate invoices and incomplete contacts before they reach your accounting system or CRM.</p><a href="#invoices">Review sample data ↓</a></div>
+        <div><h3>Data cleanup</h3><p>Flag duplicate invoices and incomplete contacts before they reach your accounting system or CRM.</p><a href="#workflows">Review sample data ↓</a></div>
       </div>
     </section>
     <section class="wrap cases09" id="projects">
@@ -97,14 +97,21 @@
       </section>
     </section>
     <section class="wrap work" id="work">
-      <div class="label">More working examples</div>
+      <div class="label">Operations &amp; automation</div>
       <h2>Test a workflow</h2>
-      <p>Check an invoice, verify a cart total or clean up contacts before importing them.</p>
-      <div class="labLinks" style="background:#e0f1e9;padding:10px 18px;border-radius:12px"><a href="lab.html#invoices">Compare invoice batches →</a><a href="lab.html#contacts">Resolve contact conflicts →</a></div><div id="root">
+      <p>Choose a problem to explore. Each example uses fictional records and runs in your browser.</p>
+      <div class="demos22" id="workflows">
+        <a href="lab.html#invoices"><img src="ledger.jpg" width="1280" height="900" alt=""><div><b>Invoice approval</b><p>Import CSV or Excel, catch repeated invoices and see the change in the balance before approval.</p><span>Review a batch →</span></div></a>
+        <a href="lab.html#contacts"><img src="people.jpg" width="1280" height="900" alt=""><div><b>CRM cleanup</b><p>Compare likely matches, undo a merge and preview the contacts ready for import.</p><span>Compare contacts →</span></div></a>
+        <a href="lab.html#sync"><img src="monitor.jpg" width="1280" height="900" alt=""><div><b>Order recovery</b><p>Interrupt a delivery, reconnect and retry. Compare the store total with the CRM record.</p><span>Open the monitor →</span></div></a>
+      </div>
+      <h3>Quick checks</h3>
+      <p>Try a smaller example below or verify a price with the live demo API.</p>
+      <div id="root">
         <noscript>Enable JavaScript to use the demos.</noscript>
       </div>
       <aside class="moreWork">
-        <div><b>Need a dashboard for live data?</b><p>Texas Weather shows how a responsive interface handles missing readings from a public API.</p></div>
+        <div><b>Need a dashboard for live data?</b><p>Compare four Texas stations, save favorite cities and explore a time series that stays readable on a phone.</p></div>
         <a href="https://luispazdev.github.io/weatherdashboard/">Explore Texas Weather ↗</a>
       </aside>
     </section></main>
@@ -138,6 +145,6 @@
         ><a href="#top">Back to top ↑</a>
       </footer>
     </div>
-    <script src="folio.js?v=commerce20"></script>
+    <script src="folio.js?v=work22"></script>
   </body>
 </html>

@@ -17,7 +17,7 @@ with sync_playwright() as p:
   if not os.getenv('LIVE'):
    def local(r):
     f=r.request.url[len(url):] or 'index.html'
-    if f in ['index.html','style.css','folio.js','mark.svg','portrait.png','motion.webp','easyshoes.jpg','pizzapp.jpg','portrait.jpg','sample.csv']:r.fulfill(path=f)
+    if f in ['index.html','style.css','folio.js','mark.svg','portrait.png','ledger.jpg','people.jpg','monitor.jpg','motion.webp','easyshoes.jpg','pizzapp.jpg','portrait.jpg','sample.csv']:r.fulfill(path=f)
     else:r.fulfill(status=404)
    a.route(url+'**',local)
   a.goto(url)
