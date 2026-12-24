@@ -17,17 +17,17 @@
     <meta property="og:image:alt" content="EasyShoes retail demo by Luis Paz" />
     <meta name="theme-color" content="#102b32" />
     <link rel="icon" href="mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="style.css?v=studio23" />
+    <link rel="stylesheet" href="style.css?v=work24" />
   </head>
   <body id="top">
-    <a href="#projects" class="skip">Skip to projects</a>
+    <a href="#services" class="skip">Skip to projects</a>
     <div class="night">
       <header class="wrap">
         <a href="#top" class="logo"
           ><img src="mark.svg" alt="" width="36" height="36" />Luis Paz Dev</a
         >
         <nav>
-          <a href="#services">Services</a><a href="#about">About</a
+          <a href="#services">Work</a><a href="#about">About</a
           ><a class="outline" href="#contact">Contact</a>
         </nav>
       </header>
@@ -35,8 +35,8 @@
         <div class="pitch">
           <div class="label">Independent web developer · Texas</div>
           <h1>Online stores.<br><em>Connected tools.</em></h1>
-          <p>I build online stores and restaurant ordering systems that keep inventory, kitchen tickets and customer records in sync.</p>
-          <div class="heroActions"><a class="primary" href="https://www.linkedin.com/in/luispazdev/">Discuss a project ↗</a><a class="quiet" href="#projects">View all demos ↓</a></div>
+          <p>I build storefronts, ordering systems and API integrations for businesses and agencies. Try a return, track a kitchen ticket or clean up a CRM import.</p>
+          <div class="heroActions"><a class="primary" href="https://www.linkedin.com/in/luispazdev/">Discuss a project ↗</a><a class="quiet" href="#services">View all 6 demos ↓</a></div>
           <div class="by"><img src="portrait.jpg" width="48" height="48" alt="Luis Paz"><div><b>Luis Paz</b><span>Irving, Texas · English &amp; Spanish</span></div></div>
         </div>
         <div class="showcase" role="group" aria-label="Preview a project">
@@ -53,16 +53,29 @@
     </div>
     <main>
     <section class="wrap solutions" id="services" aria-labelledby="solutions-title">
-      <div class="label">Services</div>
-      <h2 id="solutions-title">From checkout to the back office</h2>
+      <div class="label">Services &amp; demos</div>
+      <h2 id="solutions-title">Choose a project to try</h2>
+      <p>No sign-in required. Business demos use sample records. Texas Weather uses public weather data.</p>
       <div class="paths">
-        <div><h3>Online ordering</h3><p>Build a mobile checkout, handle returns or give kitchen staff a queue they can update as orders come in.</p><a href="#projects">Explore both demos ↓</a></div>
-        <div><h3>API integrations</h3><p>Connect your store to your CRM and make sure a retry won’t create a second sales opportunity.</p><a href="#integration">See the sync test ↓</a></div>
-        <div><h3>Data cleanup</h3><p>Flag duplicate invoices and incomplete contacts before they reach your accounting system or CRM.</p><a href="#workflows">Review sample data ↓</a></div>
+        <div>
+          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h3l3 13h11l3-9H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>Online ordering</h3>
+          <a href="https://luispazdev.github.io/easyshoes-fe/">EasyShoes <small>Return a pair and check stock by size.</small></a>
+          <a href="https://luispazdev.github.io/pizzapp/">PizzApp <small>Follow an order from oven to pickup.</small></a>
+        </div>
+        <div>
+          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h17l-4-4m5 14H4l4 4M3 7l4 4m14 6-4-4"/></svg>APIs &amp; dashboards</h3>
+          <a href="lab.html#sync">Order recovery <small>Retry a sync without a duplicate sale.</small></a>
+          <a href="https://luispazdev.github.io/weatherdashboard/">Texas Weather <small>Compare live readings at four stations.</small></a>
+        </div>
+        <div>
+          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11m3-6 2 2 4-4"/></svg>Data quality</h3>
+          <a href="lab.html#invoices">Invoice review <small>Catch duplicate bills before approval.</small></a>
+          <a href="lab.html#contacts">CRM cleanup <small>Merge two contacts, then undo it.</small></a>
+        </div>
       </div>
     </section>
     <section class="wrap cases09" id="projects">
-      <div class="label">Selected work · Interactive demos</div>
+      <div class="label">Behind the demos · Retail &amp; restaurants</div>
       <h2>What happens after checkout?</h2>
       <p>Place a sample order, then switch to the staff view. Explore both sides in the same browser with fictional data and simulated payments.</p>
       <div class="duo">
@@ -71,7 +84,7 @@
           <div class="narrative">
             <div class="label">01 / Retail &amp; inventory</div>
             <h3>EasyShoes</h3>
-            <p>Can your team put a returned pair back in stock without updating a second spreadsheet?</p>
+            <p>A return should restore stock for the size the customer bought. The demo connects checkout, fulfillment and returns so you can verify that change in the catalog.</p>
             <ul><li>Filter 36 styles by size, color, price and availability. Save favorites and compare up to three pairs.</li><li>Test a declined payment, retry with the same bag and download an itemized invoice.</li><li>Manage stock, promotions, shipments and returns. Export orders as a CSV.</li></ul>
             <details><summary>Try a purchase and return</summary><ol><li>Choose Motion 01, US size 8. Add it to the bag and press <b>+1</b>. Standard shipping with no coupon gives a total of <b>$196.00</b>.</li><li>Confirm the demo order. In <b>Admin</b>, advance it through Packed, Shipped and Delivered.</li><li>Open the ticket in <b>Orders</b> and request a return. Complete it in Admin and check size 8 under Catalog &amp; inventory.</li></ol><p>The original six styles use a live pricing API. Expanded carts use browser pricing. Inventory and fulfillment are simulated.</p></details>
             <div class="caseLinks"><a href="https://luispazdev.github.io/easyshoes-fe/">Shop the demo ↗</a><a href="https://github.com/LuisPazDev/easyshoes-fe">Code &amp; tests</a></div>
@@ -82,7 +95,7 @@
           <div class="narrative">
             <div class="label">02 / Restaurant operations</div>
             <h3>PizzApp</h3>
-            <p>Can a guest see when the kitchen starts their order without calling the restaurant?</p>
+            <p>Guests want to know when to pick up their food. Open the kitchen board in a second tab and mark a ticket as preparing. The guest tracker updates without a refresh.</p>
             <ul><li>Customize a pizza, add a combo and schedule pickup or delivery in Dallas time.</li><li>Choose a table by party size, edit a reservation or join the waitlist.</li><li>Prioritize tickets, flag delays and review peak hours and preparation times.</li></ul>
             <details><summary>Try a live kitchen update</summary><ol><li>Add a 12-inch Garden pie and citrus iced tea. With pickup, no coupon and zero tip, the demo total is <b>$21.84</b>.</li><li>Confirm the order and leave the tracker open. Return to this portfolio tab and open the <a href="https://luispazdev.github.io/pizzapp/#kitchen" target="_blank" rel="noopener">kitchen board in another tab</a>.</li><li>Move the ticket to <b>Preparing</b>. Return to the tracker to see the change. Add a ten-minute delay and check again.</li></ol><p>Both tabs must share browser storage. No ticket reaches a real restaurant.</p></details>
             <div class="caseLinks"><a href="https://luispazdev.github.io/pizzapp/" target="_blank" rel="noopener">Order in a new tab ↗</a><a href="https://github.com/LuisPazDev/pizzapp">Code &amp; tests</a></div>
@@ -106,15 +119,15 @@
     </section>
     <section class="wrap work" id="work">
       <div class="label">Operations &amp; automation</div>
-      <h2>Test a workflow</h2>
-      <p>Choose a problem to explore. Each example uses fictional records and runs in your browser.</p>
+      <h2>Check the data before it moves</h2>
+      <p>See how a correction, a merge or a delayed order changes the records you would send downstream.</p>
       <div class="demos22" id="workflows">
         <a href="lab.html#invoices"><img src="ledger.jpg" width="1280" height="900" alt=""><div><b>Invoice approval</b><p>Import CSV or Excel, catch repeated invoices and see the change in the balance before approval.</p><span>Review a batch →</span></div></a>
         <a href="lab.html#contacts"><img src="people.jpg" width="1280" height="900" alt=""><div><b>CRM cleanup</b><p>Compare likely matches, undo a merge and preview the contacts ready for import.</p><span>Compare contacts →</span></div></a>
         <a href="lab.html#sync"><img src="monitor.jpg" width="1280" height="900" alt=""><div><b>Order recovery</b><p>Interrupt a delivery, reconnect and retry. Compare the store total with the CRM record.</p><span>Open the monitor →</span></div></a>
       </div>
-      <h3>Quick checks</h3>
-      <p>Try a smaller example below or verify a price with the live demo API.</p>
+      <h3>Try a smaller test</h3>
+      <p>Use the sample records below or verify a price with the live demo API.</p>
       <div id="root">
         <noscript>Enable JavaScript to use the demos.</noscript>
       </div>
@@ -135,9 +148,12 @@
           <div class="label">Contact</div>
           <h2>What would you like to improve?</h2>
           <p>
-            Send a short LinkedIn message with the tools you use, what went wrong and what you expected. Leave out passwords and customer data. I’ll suggest a first step and how to test it.
+            Tell me what your team does today and what you want to change. I’ll reply in writing with a proposed first step and a way to test it. Please leave out passwords and customer data.
           </p>
-          <blockquote><b>Example brief</b><br>“We use WooCommerce. When a sync times out, our CRM gets two leads. Can we retry without creating a duplicate?”</blockquote>
+          <details class="brief24"><summary>What should I include?</summary>
+            <p>For a new build, describe the person using it and the task they need to complete. For a fix, share the steps that reproduce it.</p>
+            <blockquote><b>Example for an agency</b><br>“Our client uses WooCommerce. When a sync times out, the CRM gets two leads. Can you handle retries under our brand?”</blockquote>
+          </details>
           <a class="primary" href="https://www.linkedin.com/in/luispazdev/"
             >Message Luis on LinkedIn</a
           >
