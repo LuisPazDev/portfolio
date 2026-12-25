@@ -4,11 +4,31 @@
 
 A selection of interactive sample workflows for small businesses and agencies. These are independent demonstrations with fictional records. All examples use synthetic data.
 
-## From a service request to a warehouse return
+## Featured projects
 
-- [Lone Star Home Services](https://luispazdev-business.spiritedblackbird32.chatgpt.site/lone-star) — Reserve a visit and find it in FlowDesk. [Case study](https://luispazdev.github.io/portfolio/star.html)
-- [FlowDesk CRM](https://luispazdev-business.spiritedblackbird32.chatgpt.site/flowdesk) — Assign a lead, quote the job and export it. [Case study](https://luispazdev.github.io/portfolio/flow.html)
-- [Commerce Hub](https://luispazdev-business.spiritedblackbird32.chatgpt.site/commerce) — Retry an order and reconcile the invoice. [Case study](https://luispazdev.github.io/portfolio/hub.html)
+### [Commerce Hub](https://luispazdev-business.spiritedblackbird32.chatgpt.site/commerce)
+
+Retry an order after a lost confirmation, reconcile the invoice and check stock after a return.
+
+[![Warehouse dashboard showing orders, invoices and available stock](hub.jpg)](https://luispazdev-business.spiritedblackbird32.chatgpt.site/commerce)
+
+[Open demo](https://luispazdev-business.spiritedblackbird32.chatgpt.site/commerce) · [Read the case study](https://luispazdev.github.io/portfolio/hub.html)
+
+### [FlowDesk CRM](https://luispazdev-business.spiritedblackbird32.chatgpt.site/flowdesk)
+
+Assign a lead, prepare a quote and schedule a follow-up. Try importing a duplicate contact.
+
+[![Sales pipeline with deals grouped by stage](flow.jpg)](https://luispazdev-business.spiritedblackbird32.chatgpt.site/flowdesk)
+
+[Open demo](https://luispazdev-business.spiritedblackbird32.chatgpt.site/flowdesk) · [Read the case study](https://luispazdev.github.io/portfolio/flow.html)
+
+### [Lone Star Home Services](https://luispazdev-business.spiritedblackbird32.chatgpt.site/lone-star)
+
+Check a service area and book a sample visit. Open FlowDesk in the same browser to find the request.
+
+[![Texas home services website with an estimate and booking form](star.jpg)](https://luispazdev-business.spiritedblackbird32.chatgpt.site/lone-star)
+
+[Open demo](https://luispazdev-business.spiritedblackbird32.chatgpt.site/lone-star) · [Read the case study](https://luispazdev.github.io/portfolio/star.html)
 
 These independent demos use fictional records. Lone Star and FlowDesk share a temporary workspace in the same browser. Commerce Hub checks the EasyShoes catalog and replays a sample order from a local WooCommerce test. [API guide and tests](https://github.com/LuisPazDev/portfolio/tree/main/business).
 
