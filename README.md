@@ -4,6 +4,14 @@
 
 A selection of interactive sample workflows for small businesses and agencies. These are independent demonstrations with fictional records. All examples use synthetic data.
 
+## From a service request to a warehouse return
+
+- [Lone Star Home Services](https://luispazdev-business.spiritedblackbird32.chatgpt.site/lone-star) — Reserve a visit and find it in FlowDesk. [Case study](https://luispazdev.github.io/portfolio/star.html)
+- [FlowDesk CRM](https://luispazdev-business.spiritedblackbird32.chatgpt.site/flowdesk) — Assign a lead, quote the job and export it. [Case study](https://luispazdev.github.io/portfolio/flow.html)
+- [Commerce Hub](https://luispazdev-business.spiritedblackbird32.chatgpt.site/commerce) — Retry an order and reconcile the invoice. [Case study](https://luispazdev.github.io/portfolio/hub.html)
+
+These independent demos use fictional records. Lone Star and FlowDesk share a temporary workspace in the same browser. Commerce Hub checks the EasyShoes catalog and replays a sample order from a local WooCommerce test. [API guide and tests](https://github.com/LuisPazDev/portfolio/tree/main/business).
+
 | Demo | Reproduce | Check |
 | --- | --- | --- |
 | [Invoice review](https://luispazdev.github.io/portfolio/#invoices) | Replay INV-101, then approve the revision of INV-102. | The starting $465.50 remains unchanged after the replay. The replacement adds only $10. Export the sample ledger to inspect the rows. |
