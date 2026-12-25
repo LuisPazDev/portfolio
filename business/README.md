@@ -1,4 +1,4 @@
-# Luis Paz Dev · Service and commerce demos
+# LuisPazDev · Service and commerce demos
 
 An isolated, fictional workspace per browser, valid for 24 hours. No payment gateway, customer records or external notifications. This is a demonstration. The session cookie identifies a workspace, not a real employee. Anyone in that browser can switch between the Manager and Viewer previews. Use Reset demo to clear the current workspace. Expired rows are inaccessible and cleaned on subsequent workspace creation.
 

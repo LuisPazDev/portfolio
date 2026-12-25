@@ -150,13 +150,13 @@ function App() {
     return () => window.removeEventListener("hashchange", on);
   }, []);
   useEffect(() => {
-    document.title = routes[tab] + " · Workflow lab | Luis Paz Dev";
+    document.title = routes[tab] + " · Workflow lab | LuisPazDev";
   }, [tab]);
   return (
     <>
       <header>
         <div className="wrap row">
-          <a href="index.html#work">← Luis Paz Dev</a>
+          <a href="index.html#work">← LuisPazDev</a>
           <small>Workflow lab / Demo</small>
         </div>
       </header>

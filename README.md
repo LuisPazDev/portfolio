@@ -1,4 +1,4 @@
-# Luis Paz Dev · Workflow portfolio
+# LuisPazDev · Workflow portfolio
 
 [Open the portfolio](https://luispazdev.github.io/portfolio/)
 

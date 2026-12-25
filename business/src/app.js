@@ -40,7 +40,7 @@ async function load() {
         ? "Commerce Operations Hub"
         : focus < 0
           ? "Lone Star Home Services"
-          : data.services[focus] + " | Lone Star") + " · Luis Paz Dev demo";
+          : data.services[focus] + " | Lone Star") + " · LuisPazDev demo";
   document.body.className = flow ? "flow" : hub ? "hub" : "home";
   root.innerHTML = (flow || hub ? desk() : home()) + nav;
   if (!flow && !hub) estimate();
