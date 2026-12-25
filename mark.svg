@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" role="img" aria-label="Luis Paz Dev">
-<path fill="#0B2933" d="M126 80h96l-77 316h238l-61 82H20Z"/>
-<path fill="#008568" d="M250 80h158a136 136 0 0 1 0 272H295l-9 35H175l31-126h178a44 44 0 0 0 0-88H227Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Luis Paz Dev">
+<rect width="100" height="100" rx="18" fill="#05252d"/>
+<path fill="#5bf0bf" d="M48 29h33c22 0 13 32-6 32H55l-4 7H34l10-20h28c4 0 6-6 2-6H42z"/>
+<path fill="#fff5e4" d="M31 21h18L26 68h47L64 81H6z"/>
 </svg>

@@ -863,5 +863,5 @@ header nav a{display:inline-flex;min-height:44px;align-items:center}
 @media(max-width:380px){header nav{gap:6px}header .logo{font-size:0;gap:0}header .logo img{width:30px;height:30px}}
 
 /* Official header artwork */
-header a.logo img{display:block;width:clamp(104px,21vw,168px);height:auto;background:#fff;border-radius:7px;padding:0 5px;box-sizing:content-box}
-@media(max-width:560px){header a.logo img{width:clamp(88px,27vw,126px);padding:0 3px}}
+header a.logo img{display:block;width:clamp(114px,22vw,186px);height:auto;border-radius:5px}
+@media(max-width:560px){header a.logo img{width:clamp(94px,30vw,134px)}}
