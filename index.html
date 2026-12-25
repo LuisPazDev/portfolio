@@ -18,7 +18,7 @@
     <meta name="theme-color" content="#102b32" />
     <link rel="icon" href="mark.svg?v=mint" type="image/svg+xml" />
     <link rel="stylesheet" href="style.css?v=mint27" />
-  <link rel="alternate" hreflang="en" href="https://luispazdev.github.io/portfolio/"><link rel="alternate" hreflang="es" href="https://luispazdev.github.io/portfolio/es.html"></head>
+  <link rel="alternate" hreflang="en" href="https://luispazdev.github.io/portfolio/"><link rel="alternate" hreflang="es" href="https://luispazdev.github.io/portfolio/es.html"><link rel="stylesheet" href="gallery28.css"><script defer src="gallery28.js"></script></head>
   <body id="top">
     <a href="#services" class="skip">Skip to projects</a>
     <div class="night">
@@ -35,20 +35,11 @@
         <div class="pitch">
           <div class="label">Independent web developer · Texas</div>
           <h1>Online stores.<br><em>Connected tools.</em></h1>
-          <p>I build storefronts, ordering systems and API integrations for businesses and agencies. Try a return, track a kitchen ticket or clean up a CRM import.</p>
+          <p>I build storefronts and connect orders, inventory and customer records for businesses and agencies.</p>
           <div class="heroActions"><a class="primary" href="#contact">Discuss a project ↓</a><a class="quiet" href="#services">View all 6 demos ↓</a></div>
           <div class="by"><img src="portrait.jpg?v=menta3" width="48" height="48" alt="Luis Paz"><div><b>Luis Paz</b><span>Irving, Texas · English &amp; Spanish</span></div></div>
         </div>
-        <div class="showcase" role="group" aria-label="Preview a project">
-          <div class="choices">
-            <button type="button" aria-pressed="true">Retail</button>
-            <button type="button" aria-pressed="false">Restaurant</button>
-            <button type="button" aria-pressed="false">CRM</button>
-          </div>
-          <a href="https://luispazdev.github.io/easyshoes-fe/"><img src="easyshoes.jpg" alt="EasyShoes storefront"><span>Explore EasyShoes ↗</span></a>
-          <a hidden href="https://luispazdev.github.io/pizzapp/"><img src="pizzapp.jpg" alt="PizzApp ordering menu"><span>Explore PizzApp ↗</span></a>
-          <a hidden href="lab.html#contacts"><img src="people.jpg" alt="Customer record comparison"><span>Explore CRM cleanup ↗</span></a>
-        </div>
+        <div data-projects28="en"><a href="https://luispazdev.github.io/portfolio/retail.html"><img src="https://luispazdev.github.io/portfolio/easyshoes.jpg" alt="EasyShoes"/></a></div>
       </div>
     </div>
     <main>
@@ -167,16 +158,7 @@
         ><a href="#top">Back to top ↑</a>
       </footer>
     </div>
-    <script>
-      const choices = document.querySelectorAll('.choices button');
-      const previews = document.querySelectorAll('.showcase a');
-      choices.forEach((button, i) => button.addEventListener('click', () => {
-        choices.forEach((choice, j) => {
-          choice.setAttribute('aria-pressed', String(i === j));
-          previews[j].hidden = i !== j;
-        });
-      }));
-    </script>
+
     <script src="folio.js?v=work22"></script>
   </body>
 </html>
